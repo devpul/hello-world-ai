@@ -1,11 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 2 - Preparing Your AI Development Workspace</title>
+    <title>Todolist Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Hello World</h1>
+    <main class="todo-app">
+        <h1>Todolist Saya</h1>
+        <p class="subtitle">Catat dan selesaikan tugas harianmu.</p>
+
+        <form id="todo-form">
+            <label for="todo-input">Tugas baru</label>
+            <div class="input-group">
+                <input
+                    id="todo-input"
+                    type="text"
+                    placeholder="Contoh: Belajar JavaScript"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Tambah</button>
+            </div>
+        </form>
+
+        <ul id="todo-list" aria-label="Daftar tugas"></ul>
+        <p id="empty-message">Belum ada tugas. Tambahkan tugas pertamamu!</p>
+    </main>
 </body>
 </html>
